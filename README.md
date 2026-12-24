@@ -13,19 +13,10 @@ I turn cross-squad delivery complexity into source-backed plans, release gates, 
 - AI automation readiness across chatbot service migration, knowledge-source operations, reporting, and AI agent rollout foundations.
 - Evidence-first program systems for source-backed tracking, runbooks, risk registers, release checklists, and safe public artifacts.
 
-## Flagship: Truth Tools
+## Current Projects
 
-**Suite-level framing:** Truth Tools is an evidence-first technical-program reliability toolkit combining provenance-preserving evidence intake, defensible timeline compilation, agent-guided status synthesis, and deterministic pre-publication review.
-
-Conceptual flow: **Program Truth** emits the canonical `StatusArtifact` v2 directly from evidence and planning inputs; **Truth Tools** is the deterministic review gate for artifact quality and explicit health-consistency review. It does not independently determine program health.
-
-It brings together three components:
-
-- **Capture Truth** — provenance-preserving evidence intake with candidate derivation. Source provenance, unreviewed candidates, and explicit portable-review gates remain visible. [Repository](https://github.com/hilmimuktitama/capture-truth)
-- **Program Truth** — explicit assessment and evidence synthesis across delivery sources, with no bundled connectors. [Repository](https://github.com/hilmimuktitama/program-truth)
-- **Timeline Truth** — locator-only compilation for canonical handoff and schedule-drift visibility, without inventing missing dates, owners, or dependencies. [Repository](https://github.com/hilmimuktitama/timeline-truth)
-
-[Truth Tools repository](https://github.com/hilmimuktitama/truth-tools) | [Live demo](https://hilmimuktitama.github.io/truth-tools/) | [Portfolio case study](https://hilmimuktitama.github.io/work/truth-tools/)
+- **Jira Peek**: read-only Jira issues beside your terminal agents in Herdr. [Desktop app edition](https://github.com/hilmimuktitama/herdr-app-jira-peek) | [Terminal edition](https://github.com/hilmimuktitama/herdr-jira-peek) | [Case study](https://hilmimuktitama.github.io/work/herdr-app-jira-peek/)
+- **so-far**: an AI skill that turns a Jira or Linear epic into one short paragraph. Deterministic code, not the model, decides what works today. [Repository](https://github.com/hilmimuktitama/so-far) | [Case study](https://hilmimuktitama.github.io/work/so-far/)
 
 ## How I Work
 
