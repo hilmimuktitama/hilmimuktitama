@@ -4,7 +4,7 @@ Senior Technical Program Manager focused on B2B SaaS platform delivery, customer
 
 I turn cross-squad delivery complexity into source-backed plans, release gates, risk/dependency hygiene, and stakeholder-ready decisions.
 
-[Portfolio](https://hilmimuktitama.github.io) | [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/) | [Email](mailto:hilmimukti@gmail.com) | [GitHub](https://github.com/hilmimuktitama)
+[Portfolio](https://muktitama.com) | [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/) | [Email](mailto:hilmimukti@gmail.com) | [GitHub](https://github.com/hilmimuktitama)
 
 ## Focus
 
@@ -15,8 +15,8 @@ I turn cross-squad delivery complexity into source-backed plans, release gates, 
 
 ## Current Projects
 
-- **Jira Peek**: read-only Jira issues beside your terminal agents in Herdr. [Desktop app edition](https://github.com/hilmimuktitama/herdr-app-jira-peek) | [Terminal edition](https://github.com/hilmimuktitama/herdr-jira-peek) | [Case study](https://hilmimuktitama.github.io/work/herdr-app-jira-peek/)
-- **so-far**: an AI skill that turns a Jira or Linear epic into one short paragraph. Deterministic code, not the model, decides what works today. [Repository](https://github.com/hilmimuktitama/so-far) | [Case study](https://hilmimuktitama.github.io/work/so-far/)
+- **Jira Peek**: read-only Jira issues beside your terminal agents in Herdr. [Desktop app edition](https://github.com/hilmimuktitama/herdr-app-jira-peek) | [Terminal edition](https://github.com/hilmimuktitama/herdr-jira-peek) | [Case study](https://muktitama.com/work/herdr-app-jira-peek/)
+- **so-far**: an AI skill that turns a Jira or Linear epic into one short paragraph. Deterministic code, not the model, decides what works today. [Repository](https://github.com/hilmimuktitama/so-far) | [Case study](https://muktitama.com/work/so-far/)
 
 ## How I Work
 
@@ -32,4 +32,4 @@ I am investing in TPM and operator workflows that make AI-assisted delivery safe
 
 ## Contact
 
-For roles or collaboration where program/product delivery matters: [hilmimukti@gmail.com](mailto:hilmimukti@gmail.com), [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/), or [Portfolio](https://hilmimuktitama.github.io).
+For roles or collaboration where program/product delivery matters: [hilmimukti@gmail.com](mailto:hilmimukti@gmail.com), [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/), or [Portfolio](https://muktitama.com).
