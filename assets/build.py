@@ -25,7 +25,7 @@ STORY = [
     ("Replacing the status meeting is still unproven.", None),
 ]
 START = "Before September 2026"
-WIDTH, MARGIN, SIZE, LEADING, SMALL = 880, 24, 37, 56, 19
+WIDTH, MARGIN, SIZE, LEADING, SMALL = 836, 2, 37, 56, 19
 LIGHT, BOLD = 300, 700
 FIRST, STEP, MORPH = 1.4, 1.5, 0.9  # seconds
 THEMES = {
