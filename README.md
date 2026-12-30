@@ -1,35 +1,44 @@
 # Hilmi Muktitama
 
-Senior Technical Program Manager focused on B2B SaaS platform delivery, customer data/CDP foundations, AI automation readiness, and evidence-first program operations.
+*This profile is one paragraph. Bold is something you can use today. The rest is work, or not there yet.*
 
-I turn cross-squad delivery complexity into source-backed plans, release gates, risk/dependency hygiene, and stakeholder-ready decisions.
+I lead technical programs across platform, AI and customer data in B2B SaaS, from Indonesia, after 7+ years in program management, product and QA. Most of that job is finding out what is actually true about a project, so I build small tools for it. **[so-far](https://muktitama.com/demos/so-far/kafka.html) turns a Jira or Linear epic into one paragraph you can question.** It has not yet beaten a plain AI update in a head-to-head test. **[Kept](https://kept.muktitama.com/) checks an AI-written update against your notes before it is saved.** Hosted briefs are still early access. **[Jira Peek](https://github.com/hilmimuktitama/herdr-app-jira-peek) puts the Jira issue beside the terminal that mentions it,** though it is still experimental. **[pick-llm](https://github.com/hilmimuktitama/pick-llm) picks the cheapest model you already have that can do the task.** And **[17 articles](https://muktitama.com/) cover what I learn along the way.**
 
-[Portfolio](https://muktitama.com) | [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/) | [Email](mailto:hilmimukti@gmail.com) | [GitHub](https://github.com/hilmimuktitama)
+<details>
+<summary><b>Why is some of it bold?</b></summary>
+<br>
 
-## Focus
+The rule comes from so-far: a sentence turns bold when people can use the thing, not when its tickets close. Here is the same paragraph about a real Apache Kafka project on two dates.
 
-- B2B SaaS platform readiness across billing, permissions, navigation, migration, and rollout gates.
-- Customer data and CDP delivery across profiles, activity, segmentation, notes, migration, and customer intelligence foundations.
-- AI automation readiness across chatbot service migration, knowledge-source operations, reporting, and AI agent rollout foundations.
-- Evidence-first program systems for source-backed tracking, runbooks, risk registers, release checklists, and safe public artifacts.
+| 15 August 2024: epic closed, 0 of 6 usable | 12 November 2024: first release, 3 of 6 usable |
+|---|---|
+| [![Six light sentences on the day the epic closed](https://raw.githubusercontent.com/hilmimuktitama/so-far/HEAD/docs/example-finished-closed.png)](https://muktitama.com/demos/so-far/kafka.html#2024-08-15) | [![Three bold and three light sentences after the first release](https://raw.githubusercontent.com/hilmimuktitama/so-far/HEAD/docs/example-finished-mixed.png)](https://muktitama.com/demos/so-far/kafka.html#2024-11-12) |
 
-## Current Projects
+An AI wrote that story from 95 public tickets. No Kafka maintainer reviewed it, and so-far is not affiliated with The Apache Software Foundation. On this page, I decide by hand what is bold.
 
-- **Jira Peek**: read-only Jira issues beside your terminal agents in Herdr. [Desktop app edition](https://github.com/hilmimuktitama/herdr-app-jira-peek) | [Terminal edition](https://github.com/hilmimuktitama/herdr-jira-peek) | [Case study](https://muktitama.com/work/herdr-app-jira-peek/)
-- **so-far**: an AI skill that turns a Jira or Linear epic into one short paragraph. Deterministic code, not the model, decides what works today. [Repository](https://github.com/hilmimuktitama/so-far) | [Case study](https://muktitama.com/work/so-far/)
+</details>
 
-## How I Work
+<details>
+<summary><b>Try something</b></summary>
+<br>
 
-- Start with source material before writing status.
-- Keep risks, blockers, owners, dates, and assumptions explicit.
-- Separate public artifacts from private operational detail.
-- Build lightweight tooling when repeated coordination work deserves a system.
-- Translate messy delivery reality into decisions leaders and squads can act on.
+| | |
+|---|---|
+| **so-far** | `npx skills add hilmimuktitama/so-far` · [live demo](https://muktitama.com/demos/so-far/kafka.html) · [case study](https://muktitama.com/work/so-far/) |
+| **Kept** | `npx -y kept-mcp setup` · [live demo](https://kept.muktitama.com/) |
+| **Jira Peek** | [desktop edition](https://github.com/hilmimuktitama/herdr-app-jira-peek) · [terminal edition](https://github.com/hilmimuktitama/herdr-jira-peek) · [32-second video](https://muktitama.com/work/herdr-app-jira-peek/) |
+| **pick-llm** | [install guide](https://github.com/hilmimuktitama/pick-llm#install) |
 
-## Current Direction
+</details>
 
-I am investing in TPM and operator workflows that make AI-assisted delivery safer: better evidence intake, visible uncertainty, and reviewable outputs.
+<details>
+<summary><b>Read something</b></summary>
+<br>
 
-## Contact
+- [What Survived a Year of My AI Harness](https://muktitama.com/articles/what-survived-a-year-of-my-ai-harness/)
+- [“I’m Not Technical” Is Also Weaponized Incompetence](https://muktitama.com/articles/not-technical-is-also-weaponized-incompetence/)
+- [A Bridge Is the Wrong Job Description](https://muktitama.com/articles/a-bridge-is-the-wrong-job-description/)
 
-For roles or collaboration where program/product delivery matters: [hilmimukti@gmail.com](mailto:hilmimukti@gmail.com), [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/), or [Portfolio](https://muktitama.com).
+</details>
+
+[Portfolio](https://muktitama.com/) · [Resume](https://muktitama.com/resume/) · [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/) · [Email](mailto:hilmimukti@gmail.com)
