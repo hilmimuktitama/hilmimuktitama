@@ -1,8 +1,7 @@
 Technical program manager. I make small tools.
 
-[so-far](https://github.com/hilmimuktitama/so-far) an epic in one paragraph<br>
-[Jira Peek](https://github.com/hilmimuktitama/herdr-app-jira-peek) tickets beside your terminal<br>
-[Tambat](https://tambat.muktitama.com/) AI updates, checked against your notes<br>
-[pick-llm](https://github.com/hilmimuktitama/pick-llm) the cheapest model that can do the job
+[so-far](https://muktitama.com/work/so-far/) turns an epic into one paragraph you can trace back to tickets.<br>
+[Tambat](https://tambat.muktitama.com/) checks an AI-written project update against your notes.<br>
+[Still Surface](https://still-surface.muktitama.com/) turns twelve notices into one answer you can check phrase by phrase.
 
-[Writing](https://muktitama.com/) / [Resume](https://muktitama.com/resume/) / [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/)
+[Writing](https://muktitama.com/articles/) / [Resume](https://muktitama.com/resume/) / [LinkedIn](https://www.linkedin.com/in/hilmimuktitama/)
